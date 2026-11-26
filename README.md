@@ -1,3 +1,5 @@
+> 🆕 **New version:** [AI 3D Interactive Portfolio](https://github.com/Abhiz2411/ai-3d-interactive-portfolio), now with an AI RAG chatbot. Live at [abhijitzende.com](https://abhijitzende.com)
+
 ![Portfolio Preview](https://github.com/Abhiz2411/3D-interactive-portfolio/blob/main/public/assets/seo/og-image.png?raw=true)
 
 # 🚀 My Portfolio Website
